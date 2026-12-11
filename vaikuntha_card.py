@@ -84,7 +84,6 @@ font-size:13px;padding:0 26px;gap:14px;text-align:center;z-index:7}}
   <div class="ii"><div class="ic">📱</div><div>Venkatadri App &amp; flex boards<small>To guide pilgrims</small></div></div>
   <div class="ii"><div class="ic">⏰</div><div>Visit only in <span class="hl">allotted slots</span><small>Printed on ticket / token</small></div></div>
 </div></div>
-<div class="src">Source: TTD / Chief Public Relations Officer · news.tirumala.org · 10 Dec 2026</div>
 </div>
 <div class="foot"><div>TTD Call Center (24x7)<b>155257</b></div>
 <div class="c">Official Website<b>ttdevasthanams.ap.gov.in</b></div>
@@ -99,11 +98,11 @@ with sync_playwright() as p:
     pg.set_content(page); pg.wait_for_timeout(250)
     z = 1.0
     for _ in range(18):
-        ok = pg.evaluate("()=>{const s=document.querySelector('.src'),f=document.querySelector('.foot');"
-                         "return s.getBoundingClientRect().bottom <= f.getBoundingClientRect().top-6;}")
+        ok = pg.evaluate("()=>{const s=document.querySelector('.ib'),f=document.querySelector('.foot');"
+                         "return s.getBoundingClientRect().bottom <= f.getBoundingClientRect().top-14;}")
         if ok: break
         z -= 0.03
-        pg.evaluate(f"()=>document.querySelectorAll('.wrap > *:not(.src)').forEach(e=>e.style.zoom={z})")
+        pg.evaluate(f"()=>document.querySelectorAll('.wrap > *').forEach(e=>e.style.zoom={z})")
         pg.wait_for_timeout(40)
     pg.screenshot(path=OUT); b.close()
 print("OK", OUT)
