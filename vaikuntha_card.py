@@ -27,10 +27,11 @@ text-shadow:0 3px 0 #7a4b0e,0 0 18px rgba(245,201,76,.45)}}
 .ttl{{margin-top:16px;width:100%;background:linear-gradient(180deg,#9b1b1b,#5e0b0e);border:4px solid #e6b54a;
 border-radius:34px;padding:16px 16px 20px;text-align:center;box-shadow:0 5px 0 #3d0608}}
 .ttl h1{{font-family:'DejaVu Serif',Georgia,serif;font-size:56px;line-height:1.02;color:#fff3cf;letter-spacing:1px}}
-.ttl .sub{{margin-top:8px;font-size:25px;color:#f5d77a;font-weight:700}}
+.ttl .sub{{margin-top:10px;font-size:25px;color:#fff3cf;font-weight:700}}
+.ttl .sub .hl{{font-size:26px}}
 .hero{{margin-top:20px;width:100%;border:5px solid #e6b54a;border-radius:18px;overflow:hidden;
 box-shadow:0 0 0 3px #7a4b0e;background:#000}}
-.hero img{{width:100%;display:block;object-fit:cover;object-position:50% 24%;height:540px}}
+.hero img{{width:100%;display:block;object-fit:cover;object-position:50% 24%;height:440px}}
 .stats{{margin-top:20px;display:flex;gap:14px;width:100%}}
 .stats .s{{flex:1;background:#fff8e6;color:#2a1608;border:4px solid #e6b54a;border-radius:16px;padding:18px 6px;text-align:center}}
 .stats .s b{{display:block;font-size:50px;color:#8a0f14;line-height:1}}
@@ -48,10 +49,12 @@ padding:34px 22px 22px;position:relative}}
 color:#fff3cf;border:3px solid #e6b54a;border-radius:28px;padding:6px 30px;font-family:'DejaVu Serif',serif;
 font-size:23px;font-weight:700;white-space:nowrap}}
 .grid{{display:grid;grid-template-columns:1fr 1fr;gap:22px 30px}}
-.ii{{display:flex;gap:13px;align-items:center;font-size:20px;color:#3a2410;line-height:1.25;font-weight:700}}
-.ii small{{display:block;font-size:15px;font-weight:600;color:#6a4a1a}}
-.ic{{flex:0 0 56px;height:56px;border-radius:50%;background:#7d0f14;color:#fff3cf;display:flex;
-align-items:center;justify-content:center;font-size:26px}}
+.ii{{display:flex;gap:14px;align-items:center;font-size:24px;color:#2a1608;line-height:1.22;font-weight:800}}
+.ii small{{display:block;font-size:17px;font-weight:700;color:#6a4a1a;margin-top:2px}}
+.ic{{flex:0 0 62px;height:62px;border-radius:50%;background:#7d0f14;color:#fff3cf;display:flex;
+align-items:center;justify-content:center;font-size:30px}}
+.hl{{background:#ffdf7a;color:#7d0f14;padding:1px 9px;border-radius:7px;font-weight:900;box-shadow:0 1px 0 #c99a3c}}
+.hlg{{background:#1f6a3a;color:#fff;padding:1px 9px;border-radius:7px;font-weight:900}}
 .src{{margin-top:22px;font-size:14px;color:#d9c79d;text-align:center}}
 .foot{{position:absolute;left:0;right:0;bottom:0;height:98px;background:linear-gradient(180deg,#6a0b10,#3d0608);
 border-top:4px solid #e6b54a;display:flex;align-items:center;justify-content:space-around;color:#f3e2b5;
@@ -62,11 +65,11 @@ font-size:13px;padding:0 26px;gap:14px;text-align:center;z-index:7}}
 <div class="wrap">
 <div class="brand">Tirumala Darshan Info</div>
 <div class="tags">OFFICIAL UPDATES | DARSHAN INFO | TTD SERVICES | PILGRIM GUIDE</div>
-<div class="ttl"><h1>VAIKUNTHA DWARA DARSHANAM</h1><div class="sub">Dec 20 – 29, 2026 · 10 Days · Vaikuntha Ekadasi</div></div>
+<div class="ttl"><h1>VAIKUNTHA DWARA DARSHANAM</h1><div class="sub"><span class="hl">Dec 20 – 29, 2026</span> · 10 Days · Vaikuntha Ekadasi</div></div>
 <div class="hero"><img src="{fp('eo5.jpg')}"></div>
 <div class="stats">
   <div class="s"><b>33 L</b><span>Registrations</span><em>▲ from 23 L last year</em></div>
-  <div class="s"><b>8.34 L</b><span>Devotees in 10 days</span><em>1.59 L on day one</em></div>
+  <div class="s"><b>8.34 L</b><span>Devotees / 10 days</span><em>1.59 L on day one</em></div>
   <div class="s"><b>80–90 K</b><span>Darshan per day</span><em>as time permits</em></div>
 </div>
 <div class="tok">
@@ -74,12 +77,12 @@ font-size:13px;padding:0 26px;gap:14px;text-align:center;z-index:7}}
   <div class="c b"><div class="dd">DEC 22 – 29</div><div class="tt">Tokenless also allowed</div></div>
 </div>
 <div class="ib"><div class="hd">ELABORATE ARRANGEMENTS</div><div class="grid">
-  <div class="ii"><div class="ic">🍲</div><div>Annaprasadam + milk<small>From 6:00 AM onwards</small></div></div>
-  <div class="ii"><div class="ic">🚌</div><div>46 EV buses – free<small>Plus deep cleaning</small></div></div>
-  <div class="ii"><div class="ic">🟡</div><div>10 Lakh laddus ready</div></div>
+  <div class="ii"><div class="ic">🍲</div><div>Annaprasadam + milk<small>From <span class="hl">6:00 AM</span> onwards</small></div></div>
+  <div class="ii"><div class="ic">🚌</div><div><span class="hl">46 EV buses</span> – free<small>Plus deep cleaning</small></div></div>
+  <div class="ii"><div class="ic">🟡</div><div><span class="hl">10 Lakh laddus</span> kept ready</div></div>
   <div class="ii"><div class="ic">⛑️</div><div>Medical · Security · NCC · Srivari Sevaks</div></div>
-  <div class="ii"><div class="ic">📱</div><div>Venkatadri App &amp; flex boards</div></div>
-  <div class="ii"><div class="ic">⏰</div><div>Visit only in allotted slots<small>Printed on ticket / token</small></div></div>
+  <div class="ii"><div class="ic">📱</div><div>Venkatadri App &amp; flex boards<small>To guide pilgrims</small></div></div>
+  <div class="ii"><div class="ic">⏰</div><div>Visit only in <span class="hl">allotted slots</span><small>Printed on ticket / token</small></div></div>
 </div></div>
 <div class="src">Source: TTD / Chief Public Relations Officer · news.tirumala.org · 10 Dec 2026</div>
 </div>
