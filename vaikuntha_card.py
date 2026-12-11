@@ -63,8 +63,6 @@ font-size:13px;padding:0 26px;gap:14px;text-align:center;z-index:7}}
 </style></head><body>
 <div class="pillar l"></div><div class="pillar r"></div><div class="lamp l">🪔</div><div class="lamp r">🪔</div>
 <div class="wrap">
-<div class="brand">Tirumala Darshan Info</div>
-<div class="tags">OFFICIAL UPDATES | DARSHAN INFO | TTD SERVICES | PILGRIM GUIDE</div>
 <div class="ttl"><h1>VAIKUNTHA DWARA DARSHANAM</h1><div class="sub"><span class="hl">Dec 20 – 29, 2026</span> · 10 Days · Vaikuntha Ekadasi</div></div>
 <div class="hero"><img src="{fp('eo5.jpg')}"></div>
 <div class="stats">
